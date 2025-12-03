@@ -1,0 +1,114 @@
+{
+  "uid": "ir_bulanan_jakarta",
+  "title": "IR Bulanan Jakarta",
+  "schemaVersion": 37,
+  "version": 1,
+  "editable": true,
+  "refresh": "5s",
+
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+
+  "templating": {
+    "list": [
+      {
+        "name": "year",
+        "type": "query",
+        "label": "Tahun",
+        "datasource": {
+          "type": "postgres",
+          "uid": "postgres"
+        },
+        "query": "SELECT DISTINCT tahun FROM fakta_dbd_iklim ORDER BY tahun",
+        "refresh": 1,
+        "includeAll": false,
+        "multi": false
+      },
+      {
+        "name": "month",
+        "type": "query",
+        "label": "Bulan",
+        "datasource": {
+          "type": "postgres",
+          "uid": "postgres"
+        },
+        "query": "SELECT DISTINCT bulan FROM fakta_dbd_iklim ORDER BY bulan",
+        "refresh": 1,
+        "includeAll": false,
+        "multi": false
+      }
+    ]
+  },
+
+  "panels": [
+    {
+      "id": 1,
+      "type": "geomap",
+      "title": "Heatmap IR Bulanan – DKI Jakarta",
+      "datasource": {
+        "type": "postgres",
+        "uid": "postgres"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 20
+      },
+
+      "options": {
+        "view": {
+          "zoom": 10,
+          "lat": -6.2,
+          "lon": 106.82
+        },
+        "controls": {
+          "showZoom": true,
+          "showAttribution": false
+        },
+
+        "layers": [
+          {
+            "name": "DKI Base",
+            "type": "geojson",
+            "config": {
+              "geojsonUrl": "/public/maps/jakarta.geojson",
+              "style": {
+                "color": "#cccccc",
+                "opacity": 0.2,
+                "fillOpacity": 0
+              }
+            }
+          },
+          {
+            "name": "IR Choropleth",
+            "type": "geojson",
+
+            "config": {
+              "geojsonUrl": "/public/maps/colored/jakarta_colored_${year}_${month}.geojson",
+
+              "style": {
+                "fill": "{{feature.properties.fill}}",
+                "fillOpacity": "{{feature.properties['fill-opacity']}}",
+                "color": "{{feature.properties.stroke}}",
+                "weight": "{{feature.properties['stroke-width']}}"
+              },
+
+              "tooltip": {
+                "mode": "properties",
+                "fields": [
+                  { "label": "Wilayah", "value": "{{feature.properties.name}}" },
+                  { "label": "Risk Score", "value": "{{feature.properties.risk_score}}" },
+                  { "label": "Tahun", "value": "{{feature.properties.tahun}}" },
+                  { "label": "Bulan", "value": "{{feature.properties.bulan}}" }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

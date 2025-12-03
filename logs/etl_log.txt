@@ -1,0 +1,493 @@
+[2025-11-27 14:46:36] Starting EXTRACT step...
+[2025-11-27 15:26:44] Starting EXTRACT step...
+[2025-11-27 15:31:51] Starting EXTRACT step...
+[2025-11-27 16:09:28] Starting EXTRACT step...
+[2025-11-27 16:14:10] Starting EXTRACT step...
+[2025-11-27 16:15:50] Starting EXTRACT step...
+[2025-11-27 16:15:50] Loaded RAW data → raw_dbd_cases
+[2025-11-27 16:17:49] Starting EXTRACT step...
+[2025-11-27 16:17:50] Loaded RAW data → raw_dbd_cases
+[2025-11-27 16:17:50] Loaded RAW data → raw_population
+[2025-11-27 16:17:50] Loaded RAW data → raw_climate
+[2025-11-27 16:17:50] EXTRACT step completed.
+[2025-11-27 16:17:50] Starting TRANSFORM step...
+[2025-11-27 16:22:42] Starting EXTRACT step...
+[2025-11-27 16:22:42] Loaded RAW data → raw_dbd_cases
+[2025-11-27 16:22:42] Loaded RAW data → raw_population
+[2025-11-27 16:22:42] Loaded RAW data → raw_climate
+[2025-11-27 16:22:42] EXTRACT step completed.
+[2025-11-27 16:22:42] Starting TRANSFORM step...
+[2025-11-27 16:22:42] TRANSFORM step completed.
+[2025-11-27 16:22:42] Starting LOAD step...
+[2025-11-27 16:28:40] Starting EXTRACT step...
+[2025-11-27 16:28:40] Loaded RAW data → raw_dbd_cases
+[2025-11-27 16:28:41] Loaded RAW data → raw_population
+[2025-11-27 16:28:41] Loaded RAW data → raw_climate
+[2025-11-27 16:28:41] EXTRACT step completed.
+[2025-11-27 16:28:41] Starting TRANSFORM step...
+[2025-11-27 16:28:41] TRANSFORM step completed.
+[2025-11-27 16:28:41] Starting LOAD step...
+[2025-11-27 16:28:41] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-11-27 16:28:41] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-11-27 16:28:41] LOAD step completed.
+[2025-12-01 11:40:58] Starting EXTRACT step...
+[2025-12-01 11:51:55] Starting EXTRACT step...
+[2025-12-01 12:57:41] Starting EXTRACT step...
+[2025-12-01 20:51:30] Starting EXTRACT step...
+[2025-12-01 13:58:21] Starting EXTRACT step...
+[2025-12-01 14:04:20] Starting EXTRACT step...
+[2025-12-01 14:04:21] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:04:21] Loaded RAW data → raw_population
+[2025-12-01 14:04:21] Loaded RAW data → raw_climate
+[2025-12-01 14:04:21] EXTRACT step completed.
+[2025-12-01 14:04:21] Starting TRANSFORM step...
+[2025-12-01 14:04:21] TRANSFORM step completed.
+[2025-12-01 14:04:21] Starting LOAD step...
+[2025-12-01 14:04:21] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:04:21] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:04:21] LOAD step completed.
+[2025-12-01 14:05:07] Starting EXTRACT step...
+[2025-12-01 14:05:07] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:05:07] Loaded RAW data → raw_population
+[2025-12-01 14:05:07] Loaded RAW data → raw_climate
+[2025-12-01 14:05:07] EXTRACT step completed.
+[2025-12-01 14:05:07] Starting TRANSFORM step...
+[2025-12-01 14:05:08] TRANSFORM step completed.
+[2025-12-01 14:05:08] Starting LOAD step...
+[2025-12-01 14:05:08] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:05:08] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:05:08] LOAD step completed.
+[2025-12-01 14:07:24] Starting EXTRACT step...
+[2025-12-01 14:09:13] Starting EXTRACT step...
+[2025-12-01 14:09:13] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:09:14] Loaded RAW data → raw_population
+[2025-12-01 14:09:14] Loaded RAW data → raw_climate
+[2025-12-01 14:09:14] EXTRACT step completed.
+[2025-12-01 14:09:14] Starting TRANSFORM step...
+[2025-12-01 14:09:14] TRANSFORM step completed.
+[2025-12-01 14:09:14] Starting LOAD step...
+[2025-12-01 14:09:14] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:09:14] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:09:14] LOAD step completed.
+[2025-12-01 14:10:17] Starting EXTRACT step...
+[2025-12-01 14:16:25] Starting EXTRACT step...
+[2025-12-01 14:16:25] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:16:25] Loaded RAW data → raw_population
+[2025-12-01 14:16:26] Loaded RAW data → raw_climate
+[2025-12-01 14:16:26] EXTRACT step completed.
+[2025-12-01 14:16:26] Starting TRANSFORM step...
+[2025-12-01 14:16:26] TRANSFORM step completed.
+[2025-12-01 14:16:26] Starting LOAD step...
+[2025-12-01 14:16:26] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:16:26] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:16:26] LOAD step completed.
+[2025-12-01 14:18:12] Starting EXTRACT step...
+[2025-12-01 14:20:48] Starting EXTRACT step...
+[2025-12-01 14:21:24] Starting EXTRACT step...
+[2025-12-01 14:21:24] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:21:24] Loaded RAW data → raw_population
+[2025-12-01 14:21:25] Loaded RAW data → raw_climate
+[2025-12-01 14:21:25] EXTRACT step completed.
+[2025-12-01 14:21:25] Starting TRANSFORM step...
+[2025-12-01 14:21:25] TRANSFORM step completed.
+[2025-12-01 14:21:25] Starting LOAD step...
+[2025-12-01 14:21:25] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:21:25] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:21:25] LOAD step completed.
+[2025-12-01 14:23:41] Starting EXTRACT step...
+[2025-12-01 14:23:41] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:23:41] Loaded RAW data → raw_population
+[2025-12-01 14:23:41] Loaded RAW data → raw_climate
+[2025-12-01 14:23:41] EXTRACT step completed.
+[2025-12-01 14:23:41] Starting TRANSFORM step...
+[2025-12-01 14:23:41] TRANSFORM step completed.
+[2025-12-01 14:23:41] Starting LOAD step...
+[2025-12-01 14:23:41] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:23:42] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:23:42] LOAD step completed.
+[2025-12-01 14:26:47] Starting EXTRACT step...
+[2025-12-01 14:26:47] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:26:47] Loaded RAW data → raw_population
+[2025-12-01 14:26:47] Loaded RAW data → raw_climate
+[2025-12-01 14:26:47] EXTRACT step completed.
+[2025-12-01 14:26:47] Starting TRANSFORM step...
+[2025-12-01 14:26:47] TRANSFORM step completed.
+[2025-12-01 14:26:47] Starting LOAD step...
+[2025-12-01 14:26:47] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:26:48] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:26:48] LOAD step completed.
+[2025-12-01 14:30:47] Starting EXTRACT step...
+[2025-12-01 14:30:47] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:30:47] Loaded RAW data → raw_population
+[2025-12-01 14:30:47] Loaded RAW data → raw_climate
+[2025-12-01 14:30:47] EXTRACT step completed.
+[2025-12-01 14:30:47] Starting TRANSFORM step...
+[2025-12-01 14:30:47] TRANSFORM step completed.
+[2025-12-01 14:30:47] Starting LOAD step...
+[2025-12-01 14:30:48] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:30:48] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:30:48] LOAD step completed.
+[2025-12-01 14:57:14] Starting EXTRACT step...
+[2025-12-01 14:57:14] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:57:14] Loaded RAW data → raw_population
+[2025-12-01 14:57:14] Loaded RAW data → raw_climate
+[2025-12-01 14:57:14] EXTRACT step completed.
+[2025-12-01 14:57:15] Starting TRANSFORM step...
+[2025-12-01 14:57:15] TRANSFORM step completed.
+[2025-12-01 14:57:15] Starting LOAD step...
+[2025-12-01 14:57:15] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:57:15] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:57:15] LOAD step completed.
+[2025-12-01 14:58:45] Starting EXTRACT step...
+[2025-12-01 14:58:46] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:58:46] Loaded RAW data → raw_population
+[2025-12-01 14:58:46] Loaded RAW data → raw_climate
+[2025-12-01 14:58:46] EXTRACT step completed.
+[2025-12-01 14:58:46] Starting TRANSFORM step...
+[2025-12-01 14:58:46] TRANSFORM step completed.
+[2025-12-01 14:58:46] Starting LOAD step...
+[2025-12-01 14:58:46] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:58:46] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:58:46] LOAD step completed.
+[2025-12-01 14:59:48] Starting EXTRACT step...
+[2025-12-01 14:59:48] Loaded RAW data → raw_dbd_cases
+[2025-12-01 14:59:49] Loaded RAW data → raw_population
+[2025-12-01 14:59:49] Loaded RAW data → raw_climate
+[2025-12-01 14:59:49] EXTRACT step completed.
+[2025-12-01 14:59:49] Starting TRANSFORM step...
+[2025-12-01 14:59:49] TRANSFORM step completed.
+[2025-12-01 14:59:49] Starting LOAD step...
+[2025-12-01 14:59:49] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 14:59:49] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 14:59:49] LOAD step completed.
+[2025-12-01 15:09:08] Starting EXTRACT step...
+[2025-12-01 15:15:10] Starting EXTRACT step...
+[2025-12-01 15:15:10] Loaded RAW data → raw_dbd_cases
+[2025-12-01 15:15:10] Loaded RAW data → raw_population
+[2025-12-01 15:15:10] Loaded RAW data → raw_climate
+[2025-12-01 15:15:10] EXTRACT step completed.
+[2025-12-01 15:15:10] Starting TRANSFORM step...
+[2025-12-01 15:15:10] TRANSFORM step completed.
+[2025-12-01 15:15:10] Starting LOAD step...
+[2025-12-01 15:15:10] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 15:15:11] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 15:15:11] LOAD step completed.
+[2025-12-01 15:39:54] Starting EXTRACT step...
+[2025-12-01 15:39:54] Loaded RAW data → raw_dbd_cases
+[2025-12-01 15:39:54] Loaded RAW data → raw_population
+[2025-12-01 15:39:54] Loaded RAW data → raw_climate
+[2025-12-01 15:39:54] EXTRACT step completed.
+[2025-12-01 15:39:54] Starting TRANSFORM step...
+[2025-12-01 15:39:54] TRANSFORM step completed.
+[2025-12-01 15:39:54] Starting LOAD step...
+[2025-12-01 15:39:54] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 15:39:55] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 15:39:55] LOAD step completed.
+[2025-12-01 16:58:02] Starting EXTRACT step...
+[2025-12-01 16:58:02] Loaded RAW data → raw_dbd_cases
+[2025-12-01 16:58:02] Loaded RAW data → raw_population
+[2025-12-01 16:58:02] Loaded RAW data → raw_climate
+[2025-12-01 16:58:02] EXTRACT step completed.
+[2025-12-01 16:58:02] Starting TRANSFORM step...
+[2025-12-01 16:58:02] TRANSFORM step completed.
+[2025-12-01 16:58:02] Starting LOAD step...
+[2025-12-01 16:58:02] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 16:58:03] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 16:58:03] LOAD step completed.
+[2025-12-01 17:04:24] Starting EXTRACT step...
+[2025-12-01 17:04:24] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:04:24] Loaded RAW data → raw_population
+[2025-12-01 17:04:24] Loaded RAW data → raw_climate
+[2025-12-01 17:04:24] EXTRACT step completed.
+[2025-12-01 17:04:24] Starting TRANSFORM step...
+[2025-12-01 17:04:24] TRANSFORM step completed.
+[2025-12-01 17:04:24] Starting LOAD step...
+[2025-12-01 17:04:24] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:04:24] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:04:24] LOAD step completed.
+[2025-12-01 17:12:59] Starting EXTRACT step...
+[2025-12-01 17:13:00] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:13:00] Loaded RAW data → raw_population
+[2025-12-01 17:13:00] Loaded RAW data → raw_climate
+[2025-12-01 17:13:00] EXTRACT step completed.
+[2025-12-01 17:13:00] Starting TRANSFORM step...
+[2025-12-01 17:13:00] TRANSFORM step completed.
+[2025-12-01 17:13:00] Starting LOAD step...
+[2025-12-01 17:13:00] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:13:00] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:13:00] LOAD step completed.
+[2025-12-01 17:13:50] Starting EXTRACT step...
+[2025-12-01 17:13:51] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:13:51] Loaded RAW data → raw_population
+[2025-12-01 17:13:51] Loaded RAW data → raw_climate
+[2025-12-01 17:13:51] EXTRACT step completed.
+[2025-12-01 17:13:51] Starting TRANSFORM step...
+[2025-12-01 17:13:51] TRANSFORM step completed.
+[2025-12-01 17:13:51] Starting LOAD step...
+[2025-12-01 17:13:51] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:13:51] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:13:51] LOAD step completed.
+[2025-12-01 17:28:51] Starting EXTRACT step...
+[2025-12-01 17:28:51] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:28:51] Loaded RAW data → raw_population
+[2025-12-01 17:28:52] Loaded RAW data → raw_climate
+[2025-12-01 17:28:52] EXTRACT step completed.
+[2025-12-01 17:28:52] Starting TRANSFORM step...
+[2025-12-01 17:28:52] TRANSFORM step completed.
+[2025-12-01 17:28:52] Starting LOAD step...
+[2025-12-01 17:28:52] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:28:52] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:28:52] LOAD step completed.
+[2025-12-01 17:34:44] Starting EXTRACT step...
+[2025-12-01 17:34:44] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:34:44] Loaded RAW data → raw_population
+[2025-12-01 17:34:44] Loaded RAW data → raw_climate
+[2025-12-01 17:34:44] EXTRACT step completed.
+[2025-12-01 17:34:44] Starting TRANSFORM step...
+[2025-12-01 17:34:44] TRANSFORM step completed.
+[2025-12-01 17:34:44] Starting LOAD step...
+[2025-12-01 17:34:45] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:34:45] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:34:45] LOAD step completed.
+[2025-12-01 17:48:08] Starting EXTRACT step...
+[2025-12-01 17:48:08] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:48:08] Loaded RAW data → raw_population
+[2025-12-01 17:48:08] Loaded RAW data → raw_climate
+[2025-12-01 17:48:08] EXTRACT step completed.
+[2025-12-01 17:48:08] Starting TRANSFORM step...
+[2025-12-01 17:48:08] TRANSFORM step completed.
+[2025-12-01 17:48:08] Starting LOAD step...
+[2025-12-01 17:48:08] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:48:08] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:48:08] LOAD step completed.
+[2025-12-01 17:48:59] Starting EXTRACT step...
+[2025-12-01 17:49:00] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:49:00] Loaded RAW data → raw_population
+[2025-12-01 17:49:00] Loaded RAW data → raw_climate
+[2025-12-01 17:49:00] EXTRACT step completed.
+[2025-12-01 17:49:00] Starting TRANSFORM step...
+[2025-12-01 17:49:00] TRANSFORM step completed.
+[2025-12-01 17:49:00] Starting LOAD step...
+[2025-12-01 17:49:00] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:49:00] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:49:00] LOAD step completed.
+[2025-12-01 17:50:41] Starting EXTRACT step...
+[2025-12-01 17:50:41] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:50:41] Loaded RAW data → raw_population
+[2025-12-01 17:50:41] Loaded RAW data → raw_climate
+[2025-12-01 17:50:41] EXTRACT step completed.
+[2025-12-01 17:50:41] Starting TRANSFORM step...
+[2025-12-01 17:50:41] TRANSFORM step completed.
+[2025-12-01 17:50:41] Starting LOAD step...
+[2025-12-01 17:50:41] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:50:41] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:50:41] LOAD step completed.
+[2025-12-01 17:51:55] Starting EXTRACT step...
+[2025-12-01 17:51:55] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:51:55] Loaded RAW data → raw_population
+[2025-12-01 17:51:55] Loaded RAW data → raw_climate
+[2025-12-01 17:51:55] EXTRACT step completed.
+[2025-12-01 17:51:55] Starting TRANSFORM step...
+[2025-12-01 17:51:55] TRANSFORM step completed.
+[2025-12-01 17:51:55] Starting LOAD step...
+[2025-12-01 17:51:55] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:51:55] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:51:55] LOAD step completed.
+[2025-12-01 17:53:28] Starting EXTRACT step...
+[2025-12-01 17:53:28] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:53:28] Loaded RAW data → raw_population
+[2025-12-01 17:53:28] Loaded RAW data → raw_climate
+[2025-12-01 17:53:28] EXTRACT step completed.
+[2025-12-01 17:53:28] Starting TRANSFORM step...
+[2025-12-01 17:53:28] TRANSFORM step completed.
+[2025-12-01 17:53:28] Starting LOAD step...
+[2025-12-01 17:53:29] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:53:29] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:53:29] LOAD step completed.
+[2025-12-01 17:55:27] Starting EXTRACT step...
+[2025-12-01 17:55:27] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:55:27] Loaded RAW data → raw_population
+[2025-12-01 17:55:28] Loaded RAW data → raw_climate
+[2025-12-01 17:55:28] EXTRACT step completed.
+[2025-12-01 17:55:28] Starting TRANSFORM step...
+[2025-12-01 17:55:28] TRANSFORM step completed.
+[2025-12-01 17:55:28] Starting LOAD step...
+[2025-12-01 17:55:28] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:55:28] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:55:28] LOAD step completed.
+[2025-12-01 17:56:23] Starting EXTRACT step...
+[2025-12-01 17:56:23] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:56:23] Loaded RAW data → raw_population
+[2025-12-01 17:56:23] Loaded RAW data → raw_climate
+[2025-12-01 17:56:23] EXTRACT step completed.
+[2025-12-01 17:56:23] Starting TRANSFORM step...
+[2025-12-01 17:56:23] TRANSFORM step completed.
+[2025-12-01 17:56:23] Starting LOAD step...
+[2025-12-01 17:56:24] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:56:24] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:56:24] LOAD step completed.
+[2025-12-01 17:58:12] Starting EXTRACT step...
+[2025-12-01 17:58:12] Loaded RAW data → raw_dbd_cases
+[2025-12-01 17:58:12] Loaded RAW data → raw_population
+[2025-12-01 17:58:12] Loaded RAW data → raw_climate
+[2025-12-01 17:58:12] EXTRACT step completed.
+[2025-12-01 17:58:12] Starting TRANSFORM step...
+[2025-12-01 17:58:12] TRANSFORM step completed.
+[2025-12-01 17:58:12] Starting LOAD step...
+[2025-12-01 17:58:12] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 17:58:12] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 17:58:12] LOAD step completed.
+[2025-12-01 18:18:34] Starting EXTRACT step...
+[2025-12-01 18:18:34] Loaded RAW data → raw_dbd_cases
+[2025-12-01 18:18:35] Loaded RAW data → raw_population
+[2025-12-01 18:18:35] Loaded RAW data → raw_climate
+[2025-12-01 18:18:35] EXTRACT step completed.
+[2025-12-01 18:18:35] Starting TRANSFORM step...
+[2025-12-01 18:18:35] TRANSFORM step completed.
+[2025-12-01 18:18:35] Starting LOAD step...
+[2025-12-01 18:18:35] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 18:18:36] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 18:18:36] LOAD step completed.
+[2025-12-01 18:27:57] Starting EXTRACT step...
+[2025-12-01 18:27:58] Loaded RAW data → raw_dbd_cases
+[2025-12-01 18:27:58] Loaded RAW data → raw_population
+[2025-12-01 18:27:58] Loaded RAW data → raw_climate
+[2025-12-01 18:27:58] EXTRACT step completed.
+[2025-12-01 18:27:58] Starting TRANSFORM step...
+[2025-12-01 18:27:58] TRANSFORM step completed.
+[2025-12-01 18:27:58] Starting LOAD step...
+[2025-12-01 18:27:58] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 18:27:59] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 18:27:59] LOAD step completed.
+[2025-12-01 19:40:43] Starting EXTRACT step...
+[2025-12-01 19:40:43] Loaded RAW data → raw_dbd_cases
+[2025-12-01 19:40:43] Loaded RAW data → raw_population
+[2025-12-01 19:40:44] Loaded RAW data → raw_climate
+[2025-12-01 19:40:44] EXTRACT step completed.
+[2025-12-01 19:40:44] Starting TRANSFORM step...
+[2025-12-01 19:40:44] TRANSFORM step completed.
+[2025-12-01 19:40:44] Starting LOAD step...
+[2025-12-01 19:40:44] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 19:40:45] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 19:40:45] LOAD step completed.
+[2025-12-01 20:02:53] Starting EXTRACT step...
+[2025-12-01 20:02:53] Loaded RAW data → raw_dbd_cases
+[2025-12-01 20:02:53] Loaded RAW data → raw_population
+[2025-12-01 20:02:54] Loaded RAW data → raw_climate
+[2025-12-01 20:02:54] EXTRACT step completed.
+[2025-12-01 20:02:54] Starting TRANSFORM step...
+[2025-12-01 20:02:54] TRANSFORM step completed.
+[2025-12-01 20:02:54] Starting LOAD step...
+[2025-12-01 20:02:54] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 20:02:54] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 20:02:54] LOAD step completed.
+[2025-12-01 21:30:42] Starting EXTRACT step...
+[2025-12-01 21:30:42] Loaded RAW data → raw_dbd_cases
+[2025-12-01 21:30:42] Loaded RAW data → raw_population
+[2025-12-01 21:30:42] Loaded RAW data → raw_climate
+[2025-12-01 21:30:42] EXTRACT step completed.
+[2025-12-01 21:30:42] Starting TRANSFORM step...
+[2025-12-01 21:30:43] TRANSFORM step completed.
+[2025-12-01 21:30:43] Starting LOAD step...
+[2025-12-01 21:30:43] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 21:30:43] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 21:30:43] LOAD step completed.
+[2025-12-01 21:37:58] Starting EXTRACT step...
+[2025-12-01 21:37:58] Loaded RAW data → raw_dbd_cases
+[2025-12-01 21:37:58] Loaded RAW data → raw_population
+[2025-12-01 21:37:58] Loaded RAW data → raw_climate
+[2025-12-01 21:37:58] EXTRACT step completed.
+[2025-12-01 21:37:58] Starting TRANSFORM step...
+[2025-12-01 21:37:58] TRANSFORM step completed.
+[2025-12-01 21:37:58] Starting LOAD step...
+[2025-12-01 21:37:58] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 21:37:59] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 21:37:59] LOAD step completed.
+[2025-12-01 21:56:49] Starting EXTRACT step...
+[2025-12-01 21:56:49] Loaded RAW data → raw_dbd_cases
+[2025-12-01 21:56:50] Loaded RAW data → raw_population
+[2025-12-01 21:56:50] Loaded RAW data → raw_climate
+[2025-12-01 21:56:50] EXTRACT step completed.
+[2025-12-01 21:56:50] Starting TRANSFORM step...
+[2025-12-01 21:56:50] TRANSFORM step completed.
+[2025-12-01 21:56:50] Starting LOAD step...
+[2025-12-01 21:56:50] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-01 21:56:50] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-01 21:56:50] LOAD step completed.
+[2025-12-02 02:05:31] Starting EXTRACT step...
+[2025-12-02 02:05:31] Loaded RAW data → raw_dbd_cases
+[2025-12-02 02:05:31] Loaded RAW data → raw_population
+[2025-12-02 02:05:31] Loaded RAW data → raw_climate
+[2025-12-02 02:05:31] EXTRACT step completed.
+[2025-12-02 02:05:31] Starting TRANSFORM step...
+[2025-12-02 02:05:31] TRANSFORM step completed.
+[2025-12-02 02:05:31] Starting LOAD step...
+[2025-12-02 02:05:31] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 02:05:32] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 02:05:32] LOAD step completed.
+[2025-12-02 02:19:54] Starting EXTRACT step...
+[2025-12-02 02:19:54] Loaded RAW data → raw_dbd_cases
+[2025-12-02 02:19:54] Loaded RAW data → raw_population
+[2025-12-02 02:19:54] Loaded RAW data → raw_climate
+[2025-12-02 02:19:54] EXTRACT step completed.
+[2025-12-02 02:19:54] Starting TRANSFORM step...
+[2025-12-02 02:19:54] TRANSFORM step completed.
+[2025-12-02 02:19:54] Starting LOAD step...
+[2025-12-02 02:19:54] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 02:19:55] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 02:19:55] LOAD step completed.
+[2025-12-02 02:32:06] Starting EXTRACT step...
+[2025-12-02 02:32:07] Loaded RAW data → raw_dbd_cases
+[2025-12-02 02:32:07] Loaded RAW data → raw_population
+[2025-12-02 02:32:07] Loaded RAW data → raw_climate
+[2025-12-02 02:32:07] EXTRACT step completed.
+[2025-12-02 02:32:07] Starting TRANSFORM step...
+[2025-12-02 02:32:07] TRANSFORM step completed.
+[2025-12-02 02:32:07] Starting LOAD step...
+[2025-12-02 02:32:07] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 02:32:07] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 02:32:07] LOAD step completed.
+[2025-12-02 02:45:20] Starting EXTRACT step...
+[2025-12-02 02:45:20] Loaded RAW data → raw_dbd_cases
+[2025-12-02 02:45:20] Loaded RAW data → raw_population
+[2025-12-02 02:45:20] Loaded RAW data → raw_climate
+[2025-12-02 02:45:20] EXTRACT step completed.
+[2025-12-02 02:45:20] Starting TRANSFORM step...
+[2025-12-02 02:45:20] TRANSFORM step completed.
+[2025-12-02 02:45:20] Starting LOAD step...
+[2025-12-02 02:45:20] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 02:45:21] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 02:45:21] LOAD step completed.
+[2025-12-02 04:03:32] Starting EXTRACT step...
+[2025-12-02 04:03:33] Loaded RAW data → raw_dbd_cases
+[2025-12-02 04:03:33] Loaded RAW data → raw_population
+[2025-12-02 04:03:34] Loaded RAW data → raw_climate
+[2025-12-02 04:03:34] EXTRACT step completed.
+[2025-12-02 04:03:34] Starting TRANSFORM step...
+[2025-12-02 04:03:34] TRANSFORM step completed.
+[2025-12-02 04:03:34] Starting LOAD step...
+[2025-12-02 04:03:34] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 04:03:35] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 04:03:35] LOAD step completed.
+[2025-12-02 05:53:40] Starting EXTRACT step...
+[2025-12-02 05:53:40] Loaded RAW data → raw_dbd_cases
+[2025-12-02 05:53:40] Loaded RAW data → raw_population
+[2025-12-02 05:53:41] Loaded RAW data → raw_climate
+[2025-12-02 05:53:41] EXTRACT step completed.
+[2025-12-02 05:53:41] Starting TRANSFORM step...
+[2025-12-02 05:53:41] TRANSFORM step completed.
+[2025-12-02 05:53:41] Starting LOAD step...
+[2025-12-02 05:53:41] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 05:53:42] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 05:53:42] LOAD step completed.
+[2025-12-02 05:54:01] Starting EXTRACT step...
+[2025-12-02 05:54:02] Loaded RAW data → raw_dbd_cases
+[2025-12-02 05:54:02] Loaded RAW data → raw_population
+[2025-12-02 05:54:02] Loaded RAW data → raw_climate
+[2025-12-02 05:54:02] EXTRACT step completed.
+[2025-12-02 05:54:02] Starting TRANSFORM step...
+[2025-12-02 05:54:02] TRANSFORM step completed.
+[2025-12-02 05:54:02] Starting LOAD step...
+[2025-12-02 05:54:03] Saved analytics layer → analytics_layer/fakta_dbd_iklim.csv
+[2025-12-02 05:54:03] Inserted into PostgreSQL → fakta_dbd_iklim
+[2025-12-02 05:54:03] LOAD step completed.

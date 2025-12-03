@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: 'dbd'
+    orgId: 1
+    folder: 'DBD'
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards

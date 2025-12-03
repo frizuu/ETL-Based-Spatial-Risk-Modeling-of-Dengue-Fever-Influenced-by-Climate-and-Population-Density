@@ -1,0 +1,63 @@
+{
+  "uid": null,
+  "title": "Peta Risiko DBD – DKI Jakarta",
+  "schemaVersion": 37,
+  "version": 1,
+  "timezone": "browser",
+  "panels": [
+    {
+      "id": 1,
+      "type": "geomap",
+      "title": "Risk Score Map – DKI Jakarta",
+      "datasource": { "type": "postgres", "uid": "postgres" },
+      "gridPos": { "x": 0, "y": 0, "w": 24, "h": 20 },
+      "options": {
+        "view": { "zoom": 10, "lat": -6.2, "lon": 106.81 },
+        "layers": [
+          {
+            "type": "geojson",
+            "url": "/public/maps/colored/jakarta_colored_yearly_${__year}.geojson",
+            "name": "Risk Score Colored Layer",
+            "opacity": 1,
+            "style": {
+              "styleProperty": "feature",
+              "rules": [
+                {
+                  "criteria": {},
+                  "fillColor": "{{feature.properties.fill}}",
+                  "fillOpacity": "{{feature.properties['fill-opacity']}}",
+                  "strokeColor": "{{feature.properties.stroke}}",
+                  "strokeWidth": 1
+                }
+              ]
+            },
+            "tooltip": {
+              "mode": "custom",
+              "template": "<b>{{feature.properties.name}}</b><br>Risk Score: {{feature.properties.risk_score}}<br>Tahun: {{feature.properties.tahun}}"
+            }
+          }
+        ]
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "format": "table",
+          "rawQuery": true,
+          "datasource": { "type": "postgres", "uid": "postgres" },
+          "rawSql": "SELECT \n f.kabupaten_kota,\n f.tahun,\n f.risk_score,\n f.incidence_rate,\n f.curah_hujan_mm,\n f.kepadatan_penduduk,\n f.kabupaten_kota AS join_key\nFROM fakta_dbd_iklim f\nWHERE f.tahun = $__year;"
+        }
+      ]
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "type": "query",
+        "name": "__year",
+        "label": "Tahun",
+        "datasource": { "type": "postgres", "uid": "postgres" },
+        "query": "SELECT DISTINCT tahun FROM fakta_dbd_iklim ORDER BY tahun;"
+      }
+    ]
+  }
+}
